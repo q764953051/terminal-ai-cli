@@ -1,0 +1,43 @@
+{
+  "name": "terminal-ai-cli",
+  "version": "1.0.0",
+  "description": "终端 AI 助手 - 用自然语言执行系统管理任务",
+  "main": "src/index.js",
+  "bin": {
+    "tai": "./bin/tai.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "test:cross-platform": "jest --testPathPattern=cross-platform",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/",
+    "build": "tsc"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "terminal",
+    "natural-language",
+    "system-admin"
+  ],
+  "author": "zhuditao",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.0.0",
+    "inquirer": "^8.2.6",
+    "openai": "^4.0.0",
+    "ora": "^5.4.1",
+    "cli-table3": "^0.6.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
